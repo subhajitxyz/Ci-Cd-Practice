@@ -26,6 +26,11 @@ fun MainScreen(
                 fontSize = 20.sp
             )
 
+            Text(
+                text = "Hardcoded String",
+                fontSize = 20.sp
+            )
+
             Button(
                 onClick = { mainViewModel.generateRandomNum() }
             ) {
