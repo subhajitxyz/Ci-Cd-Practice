@@ -8,6 +8,7 @@ class MainViewModel(): ViewModel() {
 
     var randomNum = mutableIntStateOf(0)
 
+    // This function will generate random number.
     fun generateRandomNum () {
         val num = Random.nextInt(10)
         randomNum.value = num
